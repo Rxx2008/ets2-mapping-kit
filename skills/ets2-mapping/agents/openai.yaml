@@ -1,0 +1,4 @@
+interface:
+  display_name: "ETS2 Mapping"
+  short_description: "Build and verify ETS2 terrain, routes and depots"
+  default_prompt: "Use $ets2-mapping to inspect the current editor and plan a reversible terrain edit."
